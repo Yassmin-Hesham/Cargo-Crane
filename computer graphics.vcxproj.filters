@@ -15,17 +15,17 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <Library Include="D:\Downloads\glut-3.7.6-bin\glut-3.7.6-bin\glut32.lib" />
+    <Library Include="glut32.lib" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="glut.h">
+    <ClInclude Include="glut.h">
       <Filter>Header Files</Filter>
-    </ClCompile>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <CopyFileToFolders Include="D:\Downloads\glut-3.7.6-bin\glut-3.7.6-bin\glut32.dll" />
+    <CopyFileToFolders Include="glut32.dll" />
   </ItemGroup>
 </Project>
